@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "regalos-por-presupuesto",
+    "name": "Regalos de Navidad por Presupuesto (Menos de US$15, US$25 y US$50)",
+    "short": "Por Presupuesto",
+    "icon": "💵",
+    "accent": "#b91c1c",
+    "description": "Selecciones de regalos de Navidad en Amazon Estados Unidos organizadas por tope de precio exacto en dólares: regalos por menos de US$15 (Stocking Stuffers), regalos por menos de US$25, menos de US$50 y opciones premium con explicación de para quién es ideal cada recomendación."
+  },
+  {
+    "slug": "amigo-secreto-e-intercambios",
+    "name": "Ideas para el Amigo Secreto, Secret Santa y White Elephant",
+    "short": "Amigo Secreto",
+    "icon": "🤫",
+    "accent": "#991b1b",
+    "description": "Las mejores ideas de regalos para el Amigo Secreto (Secret Santa), White Elephant e intercambios de oficina, familia y amigos en Amazon EE. UU., clasificadas por presupuesto (US$10, US$15, US$20, US$25, US$30 y US$50) y perfil de destinatario."
+  },
+  {
+    "slug": "juguetes-y-regalos-por-edad",
+    "name": "Juguetes y Regalos de Navidad por Edad (Bebés, Niños y Adolescentes)",
+    "short": "Juguetes por Edad",
+    "icon": "🧸",
+    "accent": "#d97706",
+    "description": "Guía por tramo de edad exacto (bebés de 0 a 12 meses, niños de 1 a 12 años y adolescentes de 13 a 18 años) con los juguetes educativos, sets de LEGO, bloques magnéticos STEM, muñecas, cámaras instantáneas y juegos de mesa más valorados en Amazon Estados Unidos."
+  },
+  {
+    "slug": "regalos-de-tecnologia-y-gadgets",
+    "name": "Regalos de Tecnología, Gadgets y Audio en Amazon EE. UU.",
+    "short": "Tecnología & Gadgets",
+    "icon": "🎧",
+    "accent": "#1d4ed8",
+    "description": "Ideas de tecnología y gadgets para regalar en Navidad según intereses y presupuesto: altavoces inteligentes con Alexa (Echo Dot), lectores Kindle Paperwhite, AirTags, audífonos inalámbricos, baterías MagSafe, proyectores portátiles y accesorios gaming."
+  },
+  {
+    "slug": "regalos-para-el-hogar-y-cocina",
+    "name": "Regalos para el Hogar, Cocina, Café y Confort Navideño",
+    "short": "Hogar & Cocina",
+    "icon": "🏠",
+    "accent": "#15803d",
+    "description": "Artículos para el hogar y la cocina que triunfan en Navidad: cafeteras compactas, freidoras de aire, vasos térmicos Stanley y Owala, mantas eléctricas de sherpa, masajeadores cervicales Shiatsu, sets de vino y detalles para anfitriones."
+  },
+  {
+    "slug": "regalos-por-persona-e-intereses",
+    "name": "Regalos por Persona e Intereses (Mamá, Papá, Pareja y Hobbies)",
+    "short": "Por Persona & Gustos",
+    "icon": "🎁",
+    "accent": "#7e22ce",
+    "description": "Encuentra el regalo perfecto en Amazon según la relación y los intereses de cada persona: ideas para mamá, papá, novio, novia, esposos, abuelos, suegros, profesores, amantes del café, lectores, viajeros, deportistas y mascotas."
+  },
+  {
+    "slug": "resenas-de-regalos-amazon",
+    "name": "Reseñas de los Regalos Más Vendidos en Amazon Estados Unidos",
+    "short": "Reseñas Amazon",
+    "icon": "🏆",
+    "accent": "#b45309",
+    "description": "Análisis a fondo de los 120 productos más regalados en Navidad en Amazon EE. UU.: explicamos para quién es una buena opción cada producto, a qué edad e intereses se adapta, cuánto cuesta y sus ventajas reales."
+  },
+  {
+    "slug": "comparativas-de-regalos",
+    "name": "Comparativas de Regalos: ¿Cuál Elegir en Amazon según Edad y Presupuesto?",
+    "short": "Comparativas VS",
+    "icon": "⚖️",
+    "accent": "#0f766e",
+    "description": "Duelos directos entre los regalos más populares de Navidad (Kindle Básico vs Paperwhite, Echo Dot vs Echo Pop, Stanley vs Owala, Instax Mini 12 vs Mini Evo, LEGO vs Magna-Tiles) para decidir con seguridad cuál regalar."
+  },
+  {
+    "slug": "como-elegir-el-regalo-perfecto",
+    "name": "Cómo Elegir el Regalo de Navidad Perfecto según Edad e Intereses",
+    "short": "Cómo Elegir",
+    "icon": "✨",
+    "accent": "#be123c",
+    "description": "Metodologías prácticas para acertar con cualquier regalo de Navidad: la regla de los 4 regalos para niños, cómo elegir regalos para personas que tienen de todo, etiquetas de presupuesto y listas por etapas de vida."
+  },
+  {
+    "slug": "organizacion-y-presupuesto-navideno",
+    "name": "Organización de Compras, Presupuesto y Dinámicas de Amigo Secreto",
+    "short": "Presupuesto & Sorteos",
+    "icon": "📋",
+    "accent": "#14532d",
+    "description": "Cómo planificar el presupuesto navideño familiar sin endeudarse, reglas oficiales para organizar el Amigo Secreto y White Elephant, técnicas para envolver regalos y qué escribir en las tarjetas de Navidad."
+  },
+  {
+    "slug": "compras-y-envios-amazon-navidad",
+    "name": "Guía de Compras, Envíos Prime y Recibos de Regalo en Amazon EE. UU.",
+    "short": "Envíos Amazon US",
+    "icon": "📦",
+    "accent": "#a16207",
+    "description": "Todo lo que necesitas saber para comprar regalos de Navidad en Amazon Estados Unidos en español: fechas límite de envío Prime antes del 24 de diciembre, cómo funciona el Gift Receipt sin mostrar el precio y devoluciones extendidas hasta enero."
+  },
+  {
+    "slug": "tradiciones-y-cenas-de-navidad",
+    "name": "Tradiciones, Calcetines Navideños (Stockings) y Nochebuena en Familia",
+    "short": "Tradiciones & Hogar",
+    "icon": "🎄",
+    "accent": "#166534",
+    "description": "Juegos y dinámicas para entregar regalos en Nochebuena, cómo armar calcetines navideños (Stocking Stuffers) memorables por edad, protocolo para anfitriones e invitados y preparación acogedora del hogar en Navidad."
+  }
+]
