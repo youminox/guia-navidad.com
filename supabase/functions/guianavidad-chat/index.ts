@@ -59,9 +59,7 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     badge: "🎁 #1 Regalo Tecnológico < US$50 · Para Toda la Familia",
     title: "Amazon Echo Dot (5.ª Generación) — Altavoz Inteligente con Alexa, Sonido Mejorado y Sensor de Temperatura",
     subtitle:
-      "Ideal para jóvenes, padres, abuelos o Amigo Secreto premium (~US$25–$49): controla luces, reproduce música, pone alarmas y responde en español.",
-    rating: "4.8",
-    reviewsCount: "145.000+",
+      "Ideal para jóvenes, padres, abuelos o Amigo Secreto premium: controla luces, reproduce música, pone alarmas y responde en español.",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Amazon Echo Dot 5th Gen Smart Speaker with Alexa")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Amazon Echo Dot 5a generacion altavoz inteligente Alexa")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -71,8 +69,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "Stanley Quencher H2.0 FlowState / Owala FreeSip — Vaso Térmico de Acero Inoxidable con Asa y Pajita",
     subtitle:
       "El regalo viral favorito para mujeres, hombres, oficina, gimnasio y jóvenes: mantiene el agua helada por 48 horas y cabe en el portavasos del auto.",
-    rating: "4.8",
-    reviewsCount: "98.000+",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Stanley Quencher H2.0 FlowState Stainless Steel Vacuum Insulated Tumbler")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Stanley Quencher H2.0 vaso termico acero inoxidable")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -81,9 +77,7 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     badge: "💵 Mejor Regalo Útil por Menos de US$25 · Unisex",
     title: "Anker Power Bank Portátil / Cargador Rápido USB-C y MagSafe de Bolsillo (10.000 mAh)",
     subtitle:
-      "Perfecto para Amigo Secreto (< US$25), viajeros, adolescentes y compañeros de oficina: carga cualquier iPhone o Android a máxima velocidad.",
-    rating: "4.8",
-    reviewsCount: "72.400+",
+      "Perfecto para Amigo Secreto, viajeros, adolescentes y compañeros de oficina: carga cualquier iPhone o Android a máxima velocidad.",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Anker Portable Charger Power Bank USB C 10000mAh")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Anker Power Bank Bateria Externa 10000mAh USB C")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -93,8 +87,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "LEGO Botanicals Ramo de Flores / LEGO Classic Caja de Ladrillos Creativos Grande",
     subtitle:
       "Para niños desde 5 años (LEGO Classic) o adolescentes, parejas y madres (LEGO Botanicals): horas de construcción creativa y decoración duradera.",
-    rating: "4.9",
-    reviewsCount: "64.200+",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("LEGO Icons Flower Bouquet and LEGO Classic Large Creative Brick Box")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("LEGO Icons Ramo de Flores y LEGO Classic Caja Ladrillos")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -104,8 +96,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "MAGNA-TILES / PicassoTiles Set de 100 Bloques Magnéticos de Construcción 3D Translúcidos",
     subtitle:
       "La mejor opción para niños y niñas de 3 a 9 años: desarrolla visión espacial STEM sin pantallas y entretiene durante años con imanes seguros.",
-    rating: "4.9",
-    reviewsCount: "88.500+",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("MAGNA-TILES Classic 100-Piece Magnetic Construction Set")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("MAGNA-TILES Bloques Magneticos Construccion Ninos 100 Piezas")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -114,9 +104,7 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     badge: "📸 #1 Regalo para Niños (8–12) y Adolescentes (13–17)",
     title: "Fujifilm Instax Mini 12 — Cámara Instantánea con Espejo Selfie y Pack de Películas Instantáneas",
     subtitle:
-      "El regalo estrella para niñas, niños y adolescentes creativos (~US$75–$89): imprime fotos físicas al instante en la cena de Navidad y reuniones con amigos.",
-    rating: "4.8",
-    reviewsCount: "53.900+",
+      "El regalo estrella para niñas, niños y adolescentes creativos: imprime fotos físicas al instante en la cena de Navidad y reuniones con amigos.",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Fujifilm Instax Mini 12 Instant Camera Holiday Bundle")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Fujifilm Instax Mini 12 Camara Instantanea Pack")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -125,9 +113,7 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     badge: "📚 Mejor Regalo Premium para Lectores, Padres y Parejas",
     title: "Amazon Kindle Paperwhite (16 GB) / Kindle Básico — Pantalla Antirreflejos de 300 ppp y Batería de 10 Semanas",
     subtitle:
-      "Ideal para amantes de la lectura, padres, abuelos y viajeros (~US$99–$149): luz cálida ajustable para leer de noche sin cansar la vista y resistente al agua.",
-    rating: "4.8",
-    reviewsCount: "112.000+",
+      "Ideal para amantes de la lectura, padres, abuelos y viajeros: luz cálida ajustable para leer de noche sin cansar la vista y resistente al agua.",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Amazon Kindle Paperwhite 16GB Glare-Free Display")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Amazon Kindle Paperwhite 16GB Lector Libros Electronicos")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -136,20 +122,16 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     badge: "🏠 #1 Regalo para el Hogar y Cocina · Café & Recetas",
     title: "Cafetera Compacta Keurig K-Express / Freidora de Aire Ninja Air Fryer Pro 4-en-1",
     subtitle:
-      "Una opción infalible para mamá, papá, parejas recién mudadas y amantes del hogar (~US$59–$119): prepara café gourmet o cenas crujientes en minutos.",
-    rating: "4.8",
-    reviewsCount: "91.300+",
+      "Una opción infalible para mamá, papá, parejas recién mudadas y amantes del hogar: prepara café gourmet o cenas crujientes en minutos.",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Keurig K-Express Single Serve Coffee Maker and Ninja Air Fryer")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Cafetera Monodosis Compacta y Ninja Freidora de Aire")}&tag=${AMAZON_TAG_ES}`,
   },
   "masajeador-manta-confort": {
     id: "masajeador-manta-confort",
-    badge: "💆‍♂️ Mejor Regalo Relax para Mamá, Papá y Abuelos (< US$45)",
+    badge: "💆‍♂️ Mejor Regalo Relax para Mamá, Papá y Abuelos",
     title: "Masajeador Cervical Shiatsu con Calor Infrarrojo / Manta Térmica Eléctrica de Franela Sherpa",
     subtitle:
-      "Ideal para adultos, padres, abuelos y personas que trabajan frente al computador (~US$35–$49): alivia contracturas de cuello y espalda en 15 minutos.",
-    rating: "4.7",
-    reviewsCount: "84.600+",
+      "Ideal para adultos, padres, abuelos y personas que trabajan frente al computador: alivia contracturas de cuello y espalda en 15 minutos.",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Shiatsu Neck and Back Massager with Soothing Heat Electric Heated Throw Blanket")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Masajeador Cervical Shiatsu con Calor y Manta Electrica Sherpa")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -159,8 +141,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "Set de Regalo Navideño Burt's Bees Classics (5 Piezas) / Juego de Cartas Familiar UNO & Taco Cat Goat Cheese Pizza",
     subtitle:
       "Excelente opción por menos de US$15 para calcetines navideños (Stocking Stuffers), profesores, amigos y compañeros de trabajo.",
-    rating: "4.9",
-    reviewsCount: "118.000+",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Burts Bees Holiday Gift Set and Taco Cat Goat Cheese Pizza Card Game")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Burts Bees Set de Regalo Navidad y Juegos de Cartas Familiares")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -412,7 +392,7 @@ Deno.serve(async (req: Request) => {
       max_messages_per_session: 30,
       daily_budget_usd: 5.0,
       welcome_message:
-        "¡Hola! 🎄🎁 Soy tu Asesor de Regalos de Navidad IA de Guia-Navidad.com (modelo mini rápido). Dime la edad, los intereses y tu presupuesto en dólares (por ejemplo: menos de US$25 o Amigo Secreto) y te recomendaré el regalo perfecto en Amazon Estados Unidos explicándote para quién es ideal.",
+        "¡Hola! 🎄🎁 Soy tu Asesor de Regalos de Navidad IA de Guia-Navidad.com (modelo mini rápido). Dime la edad, los intereses y tu presupuesto en dólares y te recomendaré el regalo perfecto en Amazon Estados Unidos explicándote para quién es ideal.",
       custom_instructions: "",
     };
 
