@@ -3,137 +3,123 @@
   "pillar": "compras-y-envios-amazon-navidad",
   "path": "/compras-y-envios-amazon-navidad/como-aplicar-cupones-verdes-de-descuento-en-las-paginas-de-amazon/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "como aplicar cupones verdes de descuento en las paginas de amazon",
   "title": "El Truco de la Casilla «Apply Coupon» en Amazon para Ahorrar entre 10% y 30%",
-  "seoTitle": "El Truco de la Casilla «Apply Coupon» en Amazon para Ahorrar entre 10% y 30% | Guía de Navidad",
-  "metaDescription": "Aprende todo sobre El Truco de la Casilla «Apply Coupon» en Amazon para Ahorrar entre 10% y 30%. Consejos prácticos para elegir regalos de Navidad por edad, intereses y presupuesto en Amazon Estados Unidos.",
-  "excerpt": "Guía práctica sobre El Truco de la Casilla «Apply Coupon» en Amazon para Ahorrar entre 10% y 30%: cómo organizar tu presupuesto, acertar según la edad e intereses y aprovechar Amazon EE. UU. en Navidad.",
-  "quickAnswer": "Para aplicar con éxito El Truco de la Casilla «Apply Coupon» en Amazon para Ahorrar entre 10% y 30%, combina siempre tres criterios: la edad o etapa de vida del destinatario, sus intereses cotidianos (juguetes, tecnología o artículos para el hogar) y un tope de presupuesto definido en dólares (como menos de US$15, menos de US$25 o US$50), aprovechando el envío Prime y el Gift Receipt sin precio en Amazon EE. UU.",
-  "readingMinutes": 6,
+  "seoTitle": "El Truco de la Casilla «Apply Coupon» en Amazon para Ahorrar entre 10% y 30% | guia-navidad.com",
+  "metaDescription": "Aprende a usar los cupones verdes Apply Coupon en Amazon.com para ahorrar entre 10% y 30% en regalos navideños sin activar suscripciones por error.",
+  "excerpt": "Descubre cómo activar correctamente la casilla verde Apply Coupon en Amazon.com, evitar suscripciones accidentales y verificar el descuento en el Order Summary antes de pagar regalos.",
+  "quickAnswer": "La casilla verde **Apply coupon** ubicada debajo del precio en Amazon.com otorga descuentos directos del **10 % al 30 %** que solo se ejecutan si la marcas manualmente antes de ir al checkout. Asegúrate de tener activa la pestaña **One-time purchase** y verifica la línea **Coupon Savings** en el resumen final antes de pagar.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial holiday photography, Detailed close-up focusing on hands unwrapping a thoughtfully chosen Christmas present: Christmas delivery packages with prime ribbon, gift receipt card and holiday pine branches, on a minimalist home office desk next to a notebook, gold ribbon and pine cones, clean Scandinavian daylight-balanced interior photography with authentic textures. Photorealistic textures, authentic materials, no text, no letters, no watermarks.",
+    "prompt": "High-angle 45-degree workbench/tabletop perspective on 28mm lens: realistic scene illustrating 'El Truco de la Casilla «Apply Coupon» en Amazon para Ahorrar entre 10% y 30%' (como aplicar cupones verdes de descuento en las paginas de amazon) for guia-navidad.com, featuring equipment in graphite gray with subtle amber indicator details, on a clean stone countertop with neatly arranged accessories, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "El Truco de la Casilla «Apply Coupon» en Amazon para Ahorrar entre 10% y 30%"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **El Truco de la Casilla «Apply Coupon» en Amazon para Ahorrar entre 10% y 30%** te permite ahorrar tiempo, respetar tu presupuesto en dólares y acertar con cada persona de tu lista navideña. En **Guia-Navidad.com** hemos preparado este manual práctico paso a paso pensado para quienes compran sus regalos de Navidad en **Amazon Estados Unidos**, combinando edad, intereses y tope de gasto sin estrés."
+      "text": "Muchas rebajas de diciembre en **Amazon.com** no aparecen tachadas en rojo ni dentro de la pestaña de ofertas principales, sino ocultas en una discreta etiqueta verde justo debajo del precio con el texto **Apply X% coupon**. Si pulsas **Add to Cart** directamente sin marcar esa pequeña casilla cuadrada, pagarás el importe completo aunque la promoción esté vigente en la página. Esta mecánica es habitual en accesorios tecnológicos, termos **Owala FreeSip**, sets **PicassoTiles** y pequeños detalles de intercambio descritos en nuestra sección de [compras y envíos navideños en Amazon](/compras-y-envios-amazon-navidad/)."
     },
     {
       "type": "h2",
-      "text": "Claves prácticas sobre El Truco de la Casilla «Apply Coupon» en Amazon para Ahorrar entre 10% y 30%"
+      "text": "Casilla de cupón en ficha de producto frente a códigos promocionales en el checkout"
     },
     {
       "type": "p",
-      "text": "Cuando aplicas una metodología clara en **el truco de la casilla «apply coupon» en amazon para ahorrar entre 10% y 30%**, dejas de comprar por impulso a última hora y pasas a elegir regalos que realmente conectan con quien los recibe. Recuerda siempre que un detalle bien pensado de **[menos de US$25](/regalos-por-presupuesto/regalos-de-navidad-por-menos-de-25-dolares-amazon/)** que se usa todos los días supera a cualquier objeto costoso elegido al azar."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de Oro para Acertar por Edad, Intereses y Presupuesto",
-      "text": "Antes de añadir cualquier regalo al carrito en Amazon EE. UU., pregúntate: 1) ¿Corresponde a su etapa de edad actual?; 2) ¿Lo usará al menos una vez por semana según sus intereses (juguetes, tecnología o confort en el hogar)?; 3) ¿Está dentro de mi presupuesto acordado con Gift Receipt incluido?"
+      "text": "Los cupones verdes (*clippable coupons*) son descuentos digitales de un clic patrocinados por el fabricante o el vendedor dentro del propio listado de producto. A diferencia de los códigos alfanuméricos que se teclean manualmente en la última pantalla del pago, el cupón verde exige activar la casilla **Apply coupon** antes de pasar a caja; una vez marcada, cambia a un visto verde con el mensaje **Coupon clipped** y se descuenta automáticamente en el resumen final del pedido (*Order Summary*). Conviene revisar si la rebaja aplica solo a un color específico —por ejemplo, un **Anker Power Bank Portátil 10.000 mAh** en negro pero no en azul— y verificar también si el regalo incluye [nota de felicitación gratuita sin pagar envoltorio](/compras-y-envios-amazon-navidad/como-agregar-un-mensaje-de-regalo-personalizado-sin-pagar-envoltorio/) antes de cerrar la orden."
     },
     {
       "type": "h2",
-      "text": "Tabla de referencia rápida según presupuesto y perfil de destinatario"
+      "text": "Diferencias entre cupones de compra única, suscripción y compra múltiple"
     },
     {
       "type": "table",
-      "caption": "Guía rápida aplicada a El Truco de la Casilla «Apply Coupon» en Amazon para Ahorrar entre 10% y 30%",
       "headers": [
-        "Rango de Presupuesto",
-        "¿Para quién es una buena opción?",
-        "Ejemplos Recomendados en Amazon EE. UU."
+        "Etiqueta en la ficha del producto",
+        "Cuándo se aplica el descuento",
+        "Alcance en unidades por pedido",
+        "Precaución clave en Navidad"
       ],
       "rows": [
         [
-          "**Menos de US$15 (Stocking Stuffers)**",
-          "Calcetines navideños, profesores, vecinos y detalles complementarios",
-          "[Set Burt's Bees Classics](/resenas-de-regalos-amazon/burts-bees-holiday-gift-set-5-piezas/) y [Juego Taco Cat Goat Cheese Pizza](/resenas-de-regalos-amazon/taco-cat-goat-cheese-pizza-juego-cartas/)"
+          "Apply 10%–30% coupon (One-time purchase)",
+          "En el Order Summary antes del pago final",
+          "Generalmente 1 unidad por cuenta/pedido",
+          "Verificar que el selector esté en One-time purchase y no en Subscribe & Save"
         ],
         [
-          "**Menos de US$25 (Amigo Secreto)**",
-          "Compañeros de oficina, Secret Santa, White Elephant y amigos",
-          "[Anker Power Bank 10.000 mAh](/resenas-de-regalos-amazon/anker-power-bank-10000mah-usb-c/) y [Calentador de Taza](/resenas-de-regalos-amazon/calentador-de-taza-inteligente-escritorio/)"
+          "Save X% with Subscribe & Save coupon",
+          "Solo en la primera entrega de suscripción periódica",
+          "1 unidad en envío recurrente programado",
+          "Cancelar la suscripción tras recibir el regalo si no deseas reposiciones mensuales"
         ],
         [
-          "**US$25 a US$50 (Regalo Versátil)**",
-          "Hermanos, padres, niños (3–11 años) y jóvenes",
-          "[Amazon Echo Dot 5.ª Gen](/resenas-de-regalos-amazon/amazon-echo-dot-5ta-generacion-regalo-navidad/), [Stanley Quencher](/resenas-de-regalos-amazon/stanley-quencher-h20-flowstate-40-oz/) y [LEGO Classic](/resenas-de-regalos-amazon/lego-classic-caja-ladrillos-creativos-grande/)"
-        ],
-        [
-          "**US$50 a US$150 (Regalo Principal)**",
-          "Hijos, pareja, padres y abuelos",
-          "[Kindle Paperwhite](/resenas-de-regalos-amazon/amazon-kindle-paperwhite-16gb-lector/), [Instax Mini 12](/resenas-de-regalos-amazon/fujifilm-instax-mini-12-camara-instantanea/), [MAGNA-TILES](/resenas-de-regalos-amazon/magna-tiles-classic-100-piezas-magneticas/) y [Cafetera Keurig](/resenas-de-regalos-amazon/keurig-k-express-cafetera-compacta/)"
+          "Redeem / Save X% on 2 select items",
+          "Al añadir las unidades requeridas al carrito",
+          "Aplica a lotes combinados del mismo vendedor",
+          "Confirmar que todos los artículos pertenezcan a la misma promoción del listado"
         ]
-      ]
+      ],
+      "caption": "Tipos de etiquetas verdes y reglas de activación en el carrito navideño de Amazon.com"
     },
     {
       "type": "h2",
-      "text": "Paso a paso para aplicarlo en tus compras de esta Navidad"
+      "text": "Pasos para activar el cupón verde sin errores al comprar regalos para la familia"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Haz tu lista por nombre, edad y tope en dólares",
-          "text": "Anota a cada persona junto a su edad o interés principal (juguetes, tecnología, cocina, lectura o relax) y asigna un presupuesto fijo antes de abrir la tienda."
+          "name": "Elige primero la variante exacta de talla o color",
+          "text": "En juguetes como **LEGO Classic**, termos **Stanley Quencher H2.0 FlowState** o cámaras **Fujifilm Instax Mini 12**, cada color tiene un inventario propio. Cambia de variante antes de marcar la casilla porque el porcentaje verde puede variar o desaparecer al pasar de **30 oz** a **40 oz**."
         },
         {
-          "name": "Verifica para quién es ideal cada producto recomendado",
-          "text": "Apóyate en nuestras fichas comparativas donde explicamos exactamente qué perfil aprovecha mejor cada regalo."
+          "name": "Marca la casilla verde y comprueba el selector de compra única",
+          "text": "Asegúrate de tener seleccionado **One-time purchase** y haz clic en la casilla del cupón hasta leer la confirmación en verde. Si vas a enviar el paquete a Europa en lugar de América, confirma antes las [diferencias entre Amazon.com y Amazon.es](/compras-y-envios-amazon-navidad/diferencias-entre-comprar-en-amazon-com-estados-unidos-y-amazon-es-espana/)."
         },
         {
-          "name": "Compra con envío Prime y activa el recibo de regalo",
-          "text": "En Amazon Estados Unidos marca 'This is a gift' para incluir el Gift Receipt sin precio y disfrutar de cambios gratuitos hasta el 31 de enero."
+          "name": "Verifica la línea «Coupon Savings» en el resumen final",
+          "text": "En la pantalla **Place your order**, despliega el desglose de totales y busca la línea negativa **Coupon Savings** o **Promotion Applied**. Si no aparece, vuelve al carrito, elimina el producto, recarga la página y vuelve a marcar la casilla verde."
+        },
+        {
+          "name": "Revisa el tipo de caja si es un obsequio infantil",
+          "text": "Cuando apliques cupones en juguetes voluminosos, comprueba en la misma pantalla si puedes activar opciones como el [empaque Frustration-Free en Amazon](/compras-y-envios-amazon-navidad/que-significa-frustration-free-packaging-al-comprar-juguetes-en-amazon/) o la ocultación de contenido en caja exterior."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar en diciembre"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar de revisar si el regalo requiere pilas o accesorios:** cuando regales juguetes o gadgets, verifica si utiliza batería recargable USB-C o pilas AA/AAA para que pueda estrenarse en la misma Nochebuena.",
-        "**No usar el filtro de edad real en regalos infantiles:** elegir un juguete demasiado complejo frustra al niño; guiarte por nuestra **[tabla de juguetes por edad](/juguetes-y-regalos-por-edad/mejores-juguetes-de-navidad-por-edad-amazon-estados-unidos/)** garantiza horas de juego seguro.",
-        "**Olvidar el recibo de regalo (Gift Receipt):** incluirlo no tiene ningún costo en Amazon y da tranquilidad total al destinatario."
-      ]
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Un cupón verde por compra única no se multiplica por dos unidades iguales",
+      "title": "Límite de descuento en pedidos de varias unidades"
     },
     {
       "type": "cta",
-      "text": "¿Necesitas ideas concretas de regalos según la edad, intereses y presupuesto de tu familia? Pregúntale ahora a nuestro Asesor de Regalos IA."
+      "text": "Revisa ahora mismo las tarjetas de Amazon en esta guía para comprobar si tus regalos favoritos muestran casilla verde activa y precio actualizado, o consulta con el Asesor IA de **guia-navidad.com** para comparar opciones dentro de tu presupuesto."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo me ayuda El Truco de la Casilla «Apply Coupon» en Amazon para Ahorrar entre 10% y 30% a elegir mejores regalos en Amazon?",
-      "a": "Te proporciona un método ordenado para filtrar por edad, intereses personales y presupuesto en dólares, evitando compras impulsivas y asegurando que cada destinatario reciba algo útil y bien valorado."
+      "q": "¿Por qué marqué la casilla verde del cupón pero el carrito sigue mostrando el valor original?",
+      "a": "El descuento de la casilla verde nunca se resta en la vista previa del producto ni en el botón de añadir al carrito; solo aparece reflejado en la línea Coupon Savings del resumen final (Order Summary) justo antes de confirmar el pago."
     },
     {
-      "q": "¿Cuál es el presupuesto más recomendable para un intercambio de Amigo Secreto?",
-      "a": "En Estados Unidos y Latinoamérica el tope más equilibrado es de US$20 a US$25 (o US$15 para detalles de oficina y calcetines navideños), rango en el que existen decenas de productos de primeras marcas con envío Prime."
+      "q": "¿El cupón verde se aplica a todas las unidades si compro tres iguales para el Amigo Secreto?",
+      "a": "Los cupones verdes estándar aplican una sola vez por pedido y por cuenta, cubriendo únicamente una unidad de ese producto. Si necesitas regalar dos unidades idénticas, el descuento recaerá solo sobre la primera pieza del carrito."
     },
     {
-      "q": "¿Hasta cuándo se pueden cambiar los regalos comprados en Amazon en Navidad?",
-      "a": "La mayoría de los productos elegibles comprados en Amazon Estados Unidos entre el 1 de noviembre y el 31 de diciembre pueden devolverse o cambiarse hasta el 31 de enero del año siguiente."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Holiday Help & Gift Receipt Guide",
-      "url": "https://www.amazon.com/gp/help/customer/display.html"
+      "q": "¿Qué pasa si el cupón verde me obliga a activar Subscribe & Save?",
+      "a": "Muchos cupones altos están vinculados por defecto a la opción Subscribe & Save (compra recurrente). Debes cambiar manualmente el selector lateral a One-time purchase para ver si existe un cupón alternativo o cancelar la suscripción tras la entrega."
     }
   ],
   "related": [
-    "/compras-y-envios-amazon-navidad/",
-    "/compras-y-envios-amazon-navidad/como-comprar-regalos-de-navidad-en-amazon-estados-unidos-guia/",
-    "/compras-y-envios-amazon-navidad/como-usar-gift-receipt-recibo-de-regalo-amazon-sin-precio/",
-    "/compras-y-envios-amazon-navidad/fechas-limite-de-envio-amazon-prime-para-que-llegue-antes-del-24-de-diciembre/"
+    "/compras-y-envios-amazon-navidad/diferencias-entre-comprar-en-amazon-com-estados-unidos-y-amazon-es-espana/",
+    "/compras-y-envios-amazon-navidad/como-usar-la-busqueda-por-camara-en-la-app-de-amazon-para-encontrar-un-juguete/",
+    "/compras-y-envios-amazon-navidad/como-agregar-un-mensaje-de-regalo-personalizado-sin-pagar-envoltorio/",
+    "/compras-y-envios-amazon-navidad/que-significa-frustration-free-packaging-al-comprar-juguetes-en-amazon/"
   ],
-  "datePublished": "2026-11-23",
-  "dateModified": "2026-11-23",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-aplicar-cupones-verdes-de-descuento-en-las-paginas-de-amazon.webp"
 }

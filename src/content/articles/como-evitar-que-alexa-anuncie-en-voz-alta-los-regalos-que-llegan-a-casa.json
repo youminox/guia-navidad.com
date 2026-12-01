@@ -4,136 +4,118 @@
   "path": "/compras-y-envios-amazon-navidad/como-evitar-que-alexa-anuncie-en-voz-alta-los-regalos-que-llegan-a-casa/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como evitar que alexa anuncie en voz alta los regalos que llegan a casa",
   "title": "Cómo Desactivar las Notificaciones de Entrega en Alexa para que No Arruine la Sorpresa",
-  "seoTitle": "Cómo Desactivar las Notificaciones de Entrega en Alexa para que No Arruine la Sorpresa | Guía de Navidad",
-  "metaDescription": "Aprende todo sobre Cómo Desactivar las Notificaciones de Entrega en Alexa para que No Arruine la Sorpresa. Consejos prácticos para elegir regalos de Navidad por edad, intereses y presupuesto en Amazon Estados Unidos.",
-  "excerpt": "Guía práctica sobre Cómo Desactivar las Notificaciones de Entrega en Alexa para que No Arruine la Sorpresa: cómo organizar tu presupuesto, acertar según la edad e intereses y aprovechar Amazon EE. UU. en Navidad.",
-  "quickAnswer": "Para aplicar con éxito Cómo Desactivar las Notificaciones de Entrega en Alexa para que No Arruine la Sorpresa, combina siempre tres criterios: la edad o etapa de vida del destinatario, sus intereses cotidianos (juguetes, tecnología o artículos para el hogar) y un tope de presupuesto definido en dólares (como menos de US$15, menos de US$25 o US$50), aprovechando el envío Prime y el Gift Receipt sin precio en Amazon EE. UU.",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo Desactivar las Notificaciones de Entrega en Alexa para que No Arruine la Sorpresa | guia-navidad.com",
+  "metaDescription": "Descubre cómo evitar que Alexa anuncie en voz alta los regalos de Navidad que llegan a casa desactivando los títulos de envío en la app oficial.",
+  "excerpt": "Evita que tu altavoz Echo o pantalla Echo Show arruine la Navidad leyendo en voz alta qué compraste: desactiva paso a paso los títulos de envío en la app de Alexa.",
+  "quickAnswer": "Para evitar que Alexa revele tus regalos, abre la app Alexa en tu teléfono y ve a Más > Configuración > Notificaciones > Compras de Amazon. Desactiva \"Decir o mostrar los títulos de los artículos\" y apaga \"Incluidos artículos que puedan ser regalos\" en todas las cuentas vinculadas al hogar.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial holiday photography, Oblique tabletop photography with soft foreground bokeh and crisp focus on the gift: Christmas delivery packages with prime ribbon, gift receipt card and holiday pine branches, in a bright family playroom corner with natural wooden shelves and holiday garlands, clean Scandinavian daylight-balanced interior photography with authentic textures. Photorealistic textures, authentic materials, no text, no letters, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Cómo Desactivar las Notificaciones de Entrega en Alexa para que No Arruine la Sorpresa' (como evitar que alexa anuncie en voz alta los regalos que llegan a casa) for guia-navidad.com, featuring equipment in graphite gray with subtle amber indicator details, in a bright family home interior with clean architectural lines, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Desactivar las Notificaciones de Entrega en Alexa para que No Arruine la Sorpresa"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo Desactivar las Notificaciones de Entrega en Alexa para que No Arruine la Sorpresa** te permite ahorrar tiempo, respetar tu presupuesto en dólares y acertar con cada persona de tu lista navideña. En **Guia-Navidad.com** hemos preparado este manual práctico paso a paso pensado para quienes compran sus regalos de Navidad en **Amazon Estados Unidos**, combinando edad, intereses y tope de gasto sin estrés."
+      "text": "Imagina estar cenando en la sala mientras tu **Amazon Echo Dot (5.ª Generación)** ilumina su anillo en color amarillo y anuncia en voz alta: *\"Un envío ha llegado: Fujifilm Instax Mini 12\"*. Ese aviso automático integrado en el ecosistema de Alexa es comodísimo durante todo el año, pero en diciembre se convierte en el mayor delator de sorpresas navideñas. Desactivarlo lleva menos de dos minutos desde tu teléfono, y puedes complementarlo con otras precauciones de nuestra [guía de compras y envíos navideños](/compras-y-envios-amazon-navidad/)."
     },
     {
       "type": "h2",
-      "text": "Claves prácticas sobre Cómo Desactivar las Notificaciones de Entrega en Alexa para que No Arruine la Sorpresa"
-    },
-    {
-      "type": "p",
-      "text": "Cuando aplicas una metodología clara en **cómo desactivar las notificaciones de entrega en alexa para que no arruine la sorpresa**, dejas de comprar por impulso a última hora y pasas a elegir regalos que realmente conectan con quien los recibe. Recuerda siempre que un detalle bien pensado de **[menos de US$25](/regalos-por-presupuesto/regalos-de-navidad-por-menos-de-25-dolares-amazon/)** que se usa todos los días supera a cualquier objeto costoso elegido al azar."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de Oro para Acertar por Edad, Intereses y Presupuesto",
-      "text": "Antes de añadir cualquier regalo al carrito en Amazon EE. UU., pregúntate: 1) ¿Corresponde a su etapa de edad actual?; 2) ¿Lo usará al menos una vez por semana según sus intereses (juguetes, tecnología o confort en el hogar)?; 3) ¿Está dentro de mi presupuesto acordado con Gift Receipt incluido?"
-    },
-    {
-      "type": "h2",
-      "text": "Tabla de referencia rápida según presupuesto y perfil de destinatario"
-    },
-    {
-      "type": "table",
-      "caption": "Guía rápida aplicada a Cómo Desactivar las Notificaciones de Entrega en Alexa para que No Arruine la Sorpresa",
-      "headers": [
-        "Rango de Presupuesto",
-        "¿Para quién es una buena opción?",
-        "Ejemplos Recomendados en Amazon EE. UU."
-      ],
-      "rows": [
-        [
-          "**Menos de US$15 (Stocking Stuffers)**",
-          "Calcetines navideños, profesores, vecinos y detalles complementarios",
-          "[Set Burt's Bees Classics](/resenas-de-regalos-amazon/burts-bees-holiday-gift-set-5-piezas/) y [Juego Taco Cat Goat Cheese Pizza](/resenas-de-regalos-amazon/taco-cat-goat-cheese-pizza-juego-cartas/)"
-        ],
-        [
-          "**Menos de US$25 (Amigo Secreto)**",
-          "Compañeros de oficina, Secret Santa, White Elephant y amigos",
-          "[Anker Power Bank 10.000 mAh](/resenas-de-regalos-amazon/anker-power-bank-10000mah-usb-c/) y [Calentador de Taza](/resenas-de-regalos-amazon/calentador-de-taza-inteligente-escritorio/)"
-        ],
-        [
-          "**US$25 a US$50 (Regalo Versátil)**",
-          "Hermanos, padres, niños (3–11 años) y jóvenes",
-          "[Amazon Echo Dot 5.ª Gen](/resenas-de-regalos-amazon/amazon-echo-dot-5ta-generacion-regalo-navidad/), [Stanley Quencher](/resenas-de-regalos-amazon/stanley-quencher-h20-flowstate-40-oz/) y [LEGO Classic](/resenas-de-regalos-amazon/lego-classic-caja-ladrillos-creativos-grande/)"
-        ],
-        [
-          "**US$50 a US$150 (Regalo Principal)**",
-          "Hijos, pareja, padres y abuelos",
-          "[Kindle Paperwhite](/resenas-de-regalos-amazon/amazon-kindle-paperwhite-16gb-lector/), [Instax Mini 12](/resenas-de-regalos-amazon/fujifilm-instax-mini-12-camara-instantanea/), [MAGNA-TILES](/resenas-de-regalos-amazon/magna-tiles-classic-100-piezas-magneticas/) y [Cafetera Keurig](/resenas-de-regalos-amazon/keurig-k-express-cafetera-compacta/)"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Paso a paso para aplicarlo en tus compras de esta Navidad"
+      "text": "Pasos para silenciar los títulos de productos en la app de Alexa"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Haz tu lista por nombre, edad y tope en dólares",
-          "text": "Anota a cada persona junto a su edad o interés principal (juguetes, tecnología, cocina, lectura o relax) y asigna un presupuesto fijo antes de abrir la tienda."
+          "name": "Abre el menú de notificaciones en la app Alexa",
+          "text": "Ingresa a la aplicación oficial de **Amazon Alexa** en tu celular (con la misma cuenta donde compras en Amazon), toca **Más** en la esquina inferior derecha y entra en **Configuración**."
         },
         {
-          "name": "Verifica para quién es ideal cada producto recomendado",
-          "text": "Apóyate en nuestras fichas comparativas donde explicamos exactamente qué perfil aprovecha mejor cada regalo."
+          "name": "Accede al apartado de Compras de Amazon",
+          "text": "Dentro de Configuración, selecciona **Notificaciones** y luego pulsa sobre **Compras de Amazon** (*Amazon Shopping*) para desplegar los controles de envío."
         },
         {
-          "name": "Compra con envío Prime y activa el recibo de regalo",
-          "text": "En Amazon Estados Unidos marca 'This is a gift' para incluir el Gift Receipt sin precio y disfrutar de cambios gratuitos hasta el 31 de enero."
+          "name": "Desactiva la lectura de nombres de artículos",
+          "text": "Busca la opción **Decir o mostrar los títulos de los artículos** (*Say or show item titles*) y desactívala; dentro de ella, apaga también **Para artículos en tus alertas de entrega** (*For items in your delivery updates*)."
+        },
+        {
+          "name": "Apaga la casilla específica para posibles regalos",
+          "text": "Desactiva **Incluidos artículos que puedan ser regalos** (*Including items that might be gifts*) si prefieres que Alexa ni siquiera mencione paquetes marcados como obsequio en tus altavoces o pantallas Echo Show."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar en diciembre"
+      "text": "Qué ocurre con el anillo amarillo y las pantallas Echo Show"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar de revisar si el regalo requiere pilas o accesorios:** cuando regales juguetes o gadgets, verifica si utiliza batería recargable USB-C o pilas AA/AAA para que pueda estrenarse en la misma Nochebuena.",
-        "**No usar el filtro de edad real en regalos infantiles:** elegir un juguete demasiado complejo frustra al niño; guiarte por nuestra **[tabla de juguetes por edad](/juguetes-y-regalos-por-edad/mejores-juguetes-de-navidad-por-edad-amazon-estados-unidos/)** garantiza horas de juego seguro.",
-        "**Olvidar el recibo de regalo (Gift Receipt):** incluirlo no tiene ningún costo en Amazon y da tranquilidad total al destinatario."
-      ]
+      "type": "p",
+      "text": "Al apagar **Decir o mostrar los títulos de los artículos**, tu **Echo Dot** o **Echo Show** dejará de leer el nombre completo del producto cuando alguien diga *\"Alexa, ¿qué notificaciones tengo?\"* o al recibir el paquete en la puerta, limitándose a indicar que llegó un envío de Amazon. Si compartes dispositivos Echo con tu pareja o hijos, conviene además revisar si necesitas desactivar por completo las notificaciones de **\"En camino\"** (*Out for delivery*) y **\"Entregado\"** (*Delivered*) dentro del mismo menú hasta el 26 de diciembre. Mientras compras en tiendas físicas, también puedes aprovechar herramientas como [Amazon Lens para buscar juguetes por foto](/compras-y-envios-amazon-navidad/como-usar-la-busqueda-por-camara-en-la-app-de-amazon-para-encontrar-un-juguete/) sin dejar búsquedas visibles en la pantalla de casa."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Si varios adultos comparten un grupo familiar (**Amazon Household**) y utilizan los mismos altavoces Echo en la sala o cocina, asegúrate de repetir estos ajustes desde la app de Alexa en el teléfono de **cada cuenta adulta** vinculada al hogar, ya que las preferencias de notificaciones son independientes por perfil.",
+      "title": "Aplica el cambio en todos los perfiles adultos del hogar"
+    },
+    {
+      "type": "h2",
+      "text": "Impacto de cada interruptor dentro de Compras de Amazon en Alexa"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Interruptor en la app Alexa",
+        "Estado recomendado en diciembre",
+        "Qué hace el Echo Dot o Echo Show si queda activo"
+      ],
+      "rows": [
+        [
+          "Decir o mostrar los títulos de los artículos",
+          "Desactivado (OFF)",
+          "Pronuncia en voz alta o muestra en pantalla el nombre exacto del regalo"
+        ],
+        [
+          "Incluidos artículos que puedan ser regalos",
+          "Desactivado (OFF)",
+          "Lee detalles incluso en pedidos marcados con la casilla This is a gift"
+        ],
+        [
+          "Entregado / En camino (Delivery alerts)",
+          "Desactivado (OFF) si vives con el destinatario",
+          "Enciende la luz amarilla intermitente avisando que llegó un paquete a la puerta"
+        ]
+      ],
+      "caption": "Comportamiento de los altavoces Echo según los interruptores configurados en Notificaciones > Compras de Amazon"
     },
     {
       "type": "cta",
-      "text": "¿Necesitas ideas concretas de regalos según la edad, intereses y presupuesto de tu familia? Pregúntale ahora a nuestro Asesor de Regalos IA."
+      "text": "¿Buscas un altavoz Echo o accesorios inteligentes para regalar esta temporada? Consulta al Asesor IA o revisa el stock vigente en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo me ayuda Cómo Desactivar las Notificaciones de Entrega en Alexa para que No Arruine la Sorpresa a elegir mejores regalos en Amazon?",
-      "a": "Te proporciona un método ordenado para filtrar por edad, intereses personales y presupuesto en dólares, evitando compras impulsivas y asegurando que cada destinatario reciba algo útil y bien valorado."
+      "q": "¿Por qué parpadea una luz amarilla en mi Echo Dot cuando llega un paquete?",
+      "a": "Significa que tienes una notificación pendiente, normalmente la llegada o despacho de un paquete de Amazon. Puedes desactivar los avisos de entrega en Notificaciones > Compras de Amazon o decir \"Alexa, borra mis notificaciones\" para apagar la luz al instante."
     },
     {
-      "q": "¿Cuál es el presupuesto más recomendable para un intercambio de Amigo Secreto?",
-      "a": "En Estados Unidos y Latinoamérica el tope más equilibrado es de US$20 a US$25 (o US$15 para detalles de oficina y calcetines navideños), rango en el que existen decenas de productos de primeras marcas con envío Prime."
+      "q": "¿Si marco el pedido como regalo en Amazon, Alexa lo oculta automáticamente?",
+      "a": "No siempre. Si la opción \"Incluidos artículos que puedan ser regalos\" sigue encendida, Alexa podría anunciar el título del producto o encender la notificación igualmente. Desactivar el interruptor principal de títulos garantiza silencio total en todos tus pedidos."
     },
     {
-      "q": "¿Hasta cuándo se pueden cambiar los regalos comprados en Amazon en Navidad?",
-      "a": "La mayoría de los productos elegibles comprados en Amazon Estados Unidos entre el 1 de noviembre y el 31 de diciembre pueden devolverse o cambiarse hasta el 31 de enero del año siguiente."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Holiday Help & Gift Receipt Guide",
-      "url": "https://www.amazon.com/gp/help/customer/display.html"
+      "q": "¿Puedo volver a activar las notificaciones de entrega después de Navidad?",
+      "a": "Sí. Puedes volver exactamente a Configuración > Notificaciones > Compras de Amazon a partir del 26 de diciembre y reactivar los interruptores para recuperar las alertas de entrega en tiempo real durante el resto del año."
     }
   ],
   "related": [
-    "/compras-y-envios-amazon-navidad/",
-    "/compras-y-envios-amazon-navidad/como-comprar-regalos-de-navidad-en-amazon-estados-unidos-guia/",
-    "/compras-y-envios-amazon-navidad/como-usar-gift-receipt-recibo-de-regalo-amazon-sin-precio/",
-    "/compras-y-envios-amazon-navidad/fechas-limite-de-envio-amazon-prime-para-que-llegue-antes-del-24-de-diciembre/"
+    "/compras-y-envios-amazon-navidad/como-comprar-libros-y-juegos-en-espanol-dentro-de-amazon-estados-unidos/",
+    "/compras-y-envios-amazon-navidad/como-funciona-el-reembolso-en-saldo-de-regalo-al-devolver-un-obsequio/",
+    "/compras-y-envios-amazon-navidad/diferencias-entre-comprar-en-amazon-com-estados-unidos-y-amazon-es-espana/",
+    "/compras-y-envios-amazon-navidad/como-usar-la-busqueda-por-camara-en-la-app-de-amazon-para-encontrar-un-juguete/"
   ],
-  "datePublished": "2026-11-23",
-  "dateModified": "2026-11-23",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-evitar-que-alexa-anuncie-en-voz-alta-los-regalos-que-llegan-a-casa.webp"
 }

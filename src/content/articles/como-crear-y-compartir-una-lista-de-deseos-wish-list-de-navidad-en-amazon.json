@@ -3,137 +3,112 @@
   "pillar": "compras-y-envios-amazon-navidad",
   "path": "/compras-y-envios-amazon-navidad/como-crear-y-compartir-una-lista-de-deseos-wish-list-de-navidad-en-amazon/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "como crear y compartir una lista de deseos wish list de navidad en amazon",
   "title": "Cómo Crear y Compartir tu Lista de Deseos (Wish List) de Navidad en Amazon",
-  "seoTitle": "Cómo Crear y Compartir tu Lista de Deseos (Wish List) de Navidad en Amazon | Guía de Navidad",
-  "metaDescription": "Aprende todo sobre Cómo Crear y Compartir tu Lista de Deseos (Wish List) de Navidad en Amazon. Consejos prácticos para elegir regalos de Navidad por edad, intereses y presupuesto en Amazon Estados Unidos.",
-  "excerpt": "Guía práctica sobre Cómo Crear y Compartir tu Lista de Deseos (Wish List) de Navidad en Amazon: cómo organizar tu presupuesto, acertar según la edad e intereses y aprovechar Amazon EE. UU. en Navidad.",
-  "quickAnswer": "Para aplicar con éxito Cómo Crear y Compartir tu Lista de Deseos (Wish List) de Navidad en Amazon, combina siempre tres criterios: la edad o etapa de vida del destinatario, sus intereses cotidianos (juguetes, tecnología o artículos para el hogar) y un tope de presupuesto definido en dólares (como menos de US$15, menos de US$25 o US$50), aprovechando el envío Prime y el Gift Receipt sin precio en Amazon EE. UU.",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo Crear y Compartir tu Lista de Deseos (Wish List) de Navidad en Amazon | guia-navidad.com",
+  "metaDescription": "Paso a paso para crear y compartir una Wish List de Navidad en Amazon, ocultar tu dirección exacta y evitar que otros compren regalos repetidos.",
+  "excerpt": "Aprende a crear una Wish List de Navidad en Amazon EE. UU., activar el filtro para no arruinar sorpresas y compartir tu enlace manteniendo privada tu dirección exacta.",
+  "quickAnswer": "Para crear una Wish List navideña en Amazon, ve a Cuenta y Listas > Crear una lista, establece la privacidad en \"Compartida\" y activa \"No arruinar mis sorpresas\" en Administrar lista. Luego pulsa Invitar en modo \"Solo ver\" para enviar el enlace manteniendo oculta tu calle y número exactos.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial holiday photography, Wide interior editorial view of a festive holiday corner with natural wood and greenery: Christmas delivery packages with prime ribbon, gift receipt card and holiday pine branches, on a Scandinavian light oak table with a fresh pine sprig and satin crimson ribbon, golden hour afternoon sunlight streaming into a cozy decorated home. Photorealistic textures, authentic materials, no text, no letters, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Cómo Crear y Compartir tu Lista de Deseos (Wish List) de Navidad en Amazon' (como crear y compartir una lista de deseos wish list de navidad en amazon) for guia-navidad.com, featuring equipment in olive sage green with anodized silver accents, on a matte dark-gray technical mat with measuring tools nearby, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Crear y Compartir tu Lista de Deseos (Wish List) de Navidad en Amazon"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo Crear y Compartir tu Lista de Deseos (Wish List) de Navidad en Amazon** te permite ahorrar tiempo, respetar tu presupuesto en dólares y acertar con cada persona de tu lista navideña. En **Guia-Navidad.com** hemos preparado este manual práctico paso a paso pensado para quienes compran sus regalos de Navidad en **Amazon Estados Unidos**, combinando edad, intereses y tope de gasto sin estrés."
+      "text": "Organizar el Amigo Secreto de la oficina o coordinar las compras navideñas entre hermanos suele terminar en obsequios duplicados o tallas equivocadas. Crear una **Lista de Deseos (Wish List)** en Amazon Estados Unidos elimina las conjeturas: permite agrupar desde un **Anker Power Bank de 10.000 mAh** hasta un **LEGO Botanicals Ramo de Flores** en un enlace único, reservando automáticamente lo que alguien ya compró sin arruinar la sorpresa para ti. Puedes consultar más recursos útiles en nuestra [guía de compras y envíos navideños](/compras-y-envios-amazon-navidad/)."
     },
     {
       "type": "h2",
-      "text": "Claves prácticas sobre Cómo Crear y Compartir tu Lista de Deseos (Wish List) de Navidad en Amazon"
+      "text": "Pasos para crear y configurar tu Wish List de Navidad sin spoilers"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Crea una lista dedicada:** en Amazon.com, coloca el cursor sobre **Cuenta y Listas** y pulsa **Crear una lista**, asignándole un nombre claro como *Navidad 2026* o *Amigo Secreto*.",
+        "**Configura el nivel de privacidad:** dentro de los tres puntos (**Más > Administrar lista**), selecciona **Compartida** (*Shared*) para que únicamente quienes reciban tu enlace puedan verla, evitando que aparezca en buscadores públicos.",
+        "**Activa la protección anti-spoilers:** verifica que la casilla **No arruinar mis sorpresas** (*Don't spoil my surprises*) y **Mantener artículos comprados en la lista** permanezcan marcadas para que no desaparezcan ni te avisen quién los adquirió.",
+        "**Vincula tu dirección de envío de forma privada:** en el campo **Dirección de envío**, selecciona tu domicilio si deseas recibir paquetes directo en casa; Amazon ocultará tu calle y número exactos a terceros.",
+        "**Añade notas técnicas en cada producto:** utiliza **Agregar comentario, cantidad y prioridad** para especificar si prefieres un termo de **30 oz** frente a uno de **40 oz** o el color exacto."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo compartir el enlace y evitar errores frecuentes de compatibilidad"
     },
     {
       "type": "p",
-      "text": "Cuando aplicas una metodología clara en **cómo crear y compartir tu lista de deseos (wish list) de navidad en amazon**, dejas de comprar por impulso a última hora y pasas a elegir regalos que realmente conectan con quien los recibe. Recuerda siempre que un detalle bien pensado de **[menos de US$25](/regalos-por-presupuesto/regalos-de-navidad-por-menos-de-25-dolares-amazon/)** que se usa todos los días supera a cualquier objeto costoso elegido al azar."
+      "text": "Una vez cargados tus artículos favoritos, pulsa el botón **Invitar** (*Invite*) en la parte superior derecha y elige la modalidad **Solo ver** (*View only*) si vas a enviarla por WhatsApp al grupo familiar o de trabajo; reserva la opción **Ver y editar** únicamente si administras la lista en pareja para los regalos de los niños. Antes de añadir juguetes o artículos del hogar a tu selección navideña, conviene revisar cómo convertir las [medidas en pulgadas y onzas en la ficha de Amazon](/compras-y-envios-amazon-navidad/como-verificar-las-medidas-en-pulgadas-y-centimetros-en-la-ficha-de-amazon/) y comprobar dónde indica el fabricante si un [juguete incluye baterías o requiere destornillador](/compras-y-envios-amazon-navidad/como-saber-si-un-juguete-de-amazon-incluye-baterias-o-se-compran-aparte/)."
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Regla de Oro para Acertar por Edad, Intereses y Presupuesto",
-      "text": "Antes de añadir cualquier regalo al carrito en Amazon EE. UU., pregúntate: 1) ¿Corresponde a su etapa de edad actual?; 2) ¿Lo usará al menos una vez por semana según sus intereses (juguetes, tecnología o confort en el hogar)?; 3) ¿Está dentro de mi presupuesto acordado con Gift Receipt incluido?"
+      "text": "Aunque configures tu dirección en la lista para que familiares de otros estados te envíen regalos directos, Amazon únicamente muestra tu **nombre, ciudad y estado** al comprador durante el pago, ocultando la calle exacta y el número de puerta por privacidad.",
+      "title": "Tu dirección exacta permanece oculta para tus contactos"
     },
     {
       "type": "h2",
-      "text": "Tabla de referencia rápida según presupuesto y perfil de destinatario"
+      "text": "Ajustes recomendados según el tipo de evento navideño"
     },
     {
       "type": "table",
-      "caption": "Guía rápida aplicada a Cómo Crear y Compartir tu Lista de Deseos (Wish List) de Navidad en Amazon",
       "headers": [
-        "Rango de Presupuesto",
-        "¿Para quién es una buena opción?",
-        "Ejemplos Recomendados en Amazon EE. UU."
+        "Tipo de lista navideña",
+        "Privacidad recomendada",
+        "Permiso del enlace compartido",
+        "Ajuste de dirección de envío"
       ],
       "rows": [
         [
-          "**Menos de US$15 (Stocking Stuffers)**",
-          "Calcetines navideños, profesores, vecinos y detalles complementarios",
-          "[Set Burt's Bees Classics](/resenas-de-regalos-amazon/burts-bees-holiday-gift-set-5-piezas/) y [Juego Taco Cat Goat Cheese Pizza](/resenas-de-regalos-amazon/taco-cat-goat-cheese-pizza-juego-cartas/)"
+          "Amigo Secreto de oficina o universidad",
+          "Compartida (Shared)",
+          "Solo ver (View only)",
+          "Opcional si la entrega se hace presencialmente"
         ],
         [
-          "**Menos de US$25 (Amigo Secreto)**",
-          "Compañeros de oficina, Secret Santa, White Elephant y amigos",
-          "[Anker Power Bank 10.000 mAh](/resenas-de-regalos-amazon/anker-power-bank-10000mah-usb-c/) y [Calentador de Taza](/resenas-de-regalos-amazon/calentador-de-taza-inteligente-escritorio/)"
+          "Lista personal para familiares en otro estado",
+          "Compartida (Shared)",
+          "Solo ver (View only)",
+          "Activada con dirección privada guardada"
         ],
         [
-          "**US$25 a US$50 (Regalo Versátil)**",
-          "Hermanos, padres, niños (3–11 años) y jóvenes",
-          "[Amazon Echo Dot 5.ª Gen](/resenas-de-regalos-amazon/amazon-echo-dot-5ta-generacion-regalo-navidad/), [Stanley Quencher](/resenas-de-regalos-amazon/stanley-quencher-h20-flowstate-40-oz/) y [LEGO Classic](/resenas-de-regalos-amazon/lego-classic-caja-ladrillos-creativos-grande/)"
-        ],
-        [
-          "**US$50 a US$150 (Regalo Principal)**",
-          "Hijos, pareja, padres y abuelos",
-          "[Kindle Paperwhite](/resenas-de-regalos-amazon/amazon-kindle-paperwhite-16gb-lector/), [Instax Mini 12](/resenas-de-regalos-amazon/fujifilm-instax-mini-12-camara-instantanea/), [MAGNA-TILES](/resenas-de-regalos-amazon/magna-tiles-classic-100-piezas-magneticas/) y [Cafetera Keurig](/resenas-de-regalos-amazon/keurig-k-express-cafetera-compacta/)"
+          "Lista conjunta de padres para regalos de hijos",
+          "Privada hasta invitar a tu pareja",
+          "Ver y editar (View and edit)",
+          "Activada con dirección familiar única"
         ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Paso a paso para aplicarlo en tus compras de esta Navidad"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Haz tu lista por nombre, edad y tope en dólares",
-          "text": "Anota a cada persona junto a su edad o interés principal (juguetes, tecnología, cocina, lectura o relax) y asigna un presupuesto fijo antes de abrir la tienda."
-        },
-        {
-          "name": "Verifica para quién es ideal cada producto recomendado",
-          "text": "Apóyate en nuestras fichas comparativas donde explicamos exactamente qué perfil aprovecha mejor cada regalo."
-        },
-        {
-          "name": "Compra con envío Prime y activa el recibo de regalo",
-          "text": "En Amazon Estados Unidos marca 'This is a gift' para incluir el Gift Receipt sin precio y disfrutar de cambios gratuitos hasta el 31 de enero."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar en diciembre"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar de revisar si el regalo requiere pilas o accesorios:** cuando regales juguetes o gadgets, verifica si utiliza batería recargable USB-C o pilas AA/AAA para que pueda estrenarse en la misma Nochebuena.",
-        "**No usar el filtro de edad real en regalos infantiles:** elegir un juguete demasiado complejo frustra al niño; guiarte por nuestra **[tabla de juguetes por edad](/juguetes-y-regalos-por-edad/mejores-juguetes-de-navidad-por-edad-amazon-estados-unidos/)** garantiza horas de juego seguro.",
-        "**Olvidar el recibo de regalo (Gift Receipt):** incluirlo no tiene ningún costo en Amazon y da tranquilidad total al destinatario."
-      ]
+      ],
+      "caption": "Configuración ideal de privacidad y permisos en Amazon Wish List según el tipo de destinatario"
     },
     {
       "type": "cta",
-      "text": "¿Necesitas ideas concretas de regalos según la edad, intereses y presupuesto de tu familia? Pregúntale ahora a nuestro Asesor de Regalos IA."
+      "text": "¿Buscas inspiración para completar tu lista con opciones prácticas por edad o interés? Consulta al Asesor IA o revisa el stock vigente en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo me ayuda Cómo Crear y Compartir tu Lista de Deseos (Wish List) de Navidad en Amazon a elegir mejores regalos en Amazon?",
-      "a": "Te proporciona un método ordenado para filtrar por edad, intereses personales y presupuesto en dólares, evitando compras impulsivas y asegurando que cada destinatario reciba algo útil y bien valorado."
+      "q": "¿Cómo sé si alguien ya compró algo de mi lista sin ver el spoiler?",
+      "a": "Cuando otra persona entra a tu enlace y compra un regalo desde la lista, Amazon mueve automáticamente el artículo a la pestaña Comprado para los demás invitados, mientras que a ti te sigue apareciendo sin revelar que ya fue adquirido durante varias semanas si activaste \"No arruinar mis sorpresas\"."
     },
     {
-      "q": "¿Cuál es el presupuesto más recomendable para un intercambio de Amigo Secreto?",
-      "a": "En Estados Unidos y Latinoamérica el tope más equilibrado es de US$20 a US$25 (o US$15 para detalles de oficina y calcetines navideños), rango en el que existen decenas de productos de primeras marcas con envío Prime."
+      "q": "¿Mis compañeros de oficina necesitan cuenta de Amazon para ver mi Wish List?",
+      "a": "Sí, el enlace de \"Solo ver\" funciona desde cualquier navegador o app de Amazon. Sin embargo, para que el sistema marque el artículo como adquirido y evite duplicados, la otra persona debe iniciar sesión con su propia cuenta de Amazon antes de finalizar la compra."
     },
     {
-      "q": "¿Hasta cuándo se pueden cambiar los regalos comprados en Amazon en Navidad?",
-      "a": "La mayoría de los productos elegibles comprados en Amazon Estados Unidos entre el 1 de noviembre y el 31 de diciembre pueden devolverse o cambiarse hasta el 31 de enero del año siguiente."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Holiday Help & Gift Receipt Guide",
-      "url": "https://www.amazon.com/gp/help/customer/display.html"
+      "q": "¿Si creo una lista compartida aparecerá en búsquedas públicas con mi nombre?",
+      "a": "No. Si eliges \"Compartida\" (Shared), únicamente las personas a las que envíes la URL directa podrán abrir la lista. La modalidad \"Pública\" (Public) es la única que permite que terceros encuentren tu lista buscando tu nombre en Amazon."
     }
   ],
   "related": [
-    "/compras-y-envios-amazon-navidad/",
-    "/compras-y-envios-amazon-navidad/como-comprar-regalos-de-navidad-en-amazon-estados-unidos-guia/",
-    "/compras-y-envios-amazon-navidad/como-usar-gift-receipt-recibo-de-regalo-amazon-sin-precio/",
-    "/compras-y-envios-amazon-navidad/fechas-limite-de-envio-amazon-prime-para-que-llegue-antes-del-24-de-diciembre/"
+    "/compras-y-envios-amazon-navidad/como-verificar-las-medidas-en-pulgadas-y-centimetros-en-la-ficha-de-amazon/",
+    "/compras-y-envios-amazon-navidad/como-registrar-un-dispositivo-echo-o-kindle-como-regalo-al-comprarlo/",
+    "/compras-y-envios-amazon-navidad/como-revisar-la-foto-de-entrega-de-amazon-logistics-en-tu-celular/",
+    "/compras-y-envios-amazon-navidad/como-saber-si-un-juguete-de-amazon-incluye-baterias-o-se-compran-aparte/"
   ],
-  "datePublished": "2026-11-23",
-  "dateModified": "2026-11-23",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-crear-y-compartir-una-lista-de-deseos-wish-list-de-navidad-en-amazon.webp"
 }

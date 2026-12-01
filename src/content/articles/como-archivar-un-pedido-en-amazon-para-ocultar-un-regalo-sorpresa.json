@@ -3,137 +3,112 @@
   "pillar": "compras-y-envios-amazon-navidad",
   "path": "/compras-y-envios-amazon-navidad/como-archivar-un-pedido-en-amazon-para-ocultar-un-regalo-sorpresa/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "como archivar un pedido en amazon para ocultar un regalo sorpresa",
   "title": "Paso a Paso: Cómo Archivar un Pedido en Amazon para Ocultar una Sorpresa Navideña",
-  "seoTitle": "Paso a Paso: Cómo Archivar un Pedido en Amazon para Ocultar una Sorpresa Navideña | Guía de Navidad",
-  "metaDescription": "Aprende todo sobre Paso a Paso: Cómo Archivar un Pedido en Amazon para Ocultar una Sorpresa Navideña. Consejos prácticos para elegir regalos de Navidad por edad, intereses y presupuesto en Amazon Estados Unidos.",
-  "excerpt": "Guía práctica sobre Paso a Paso: Cómo Archivar un Pedido en Amazon para Ocultar una Sorpresa Navideña: cómo organizar tu presupuesto, acertar según la edad e intereses y aprovechar Amazon EE. UU. en Navidad.",
-  "quickAnswer": "Para aplicar con éxito Paso a Paso: Cómo Archivar un Pedido en Amazon para Ocultar una Sorpresa Navideña, combina siempre tres criterios: la edad o etapa de vida del destinatario, sus intereses cotidianos (juguetes, tecnología o artículos para el hogar) y un tope de presupuesto definido en dólares (como menos de US$15, menos de US$25 o US$50), aprovechando el envío Prime y el Gift Receipt sin precio en Amazon EE. UU.",
+  "seoTitle": "Paso a Paso: Cómo Archivar un Pedido en Amazon para Ocultar una Sorpresa Navideña | guia-navidad.com",
+  "metaDescription": "Aprende paso a paso cómo archivar un pedido en Amazon desde el navegador para ocultar un regalo de Navidad, su límite de 500 órdenes y qué alertas desactivar.",
+  "excerpt": "Mueve cualquier compra navideña a Archived Orders desde el navegador en Amazon EE. UU., conoce el límite de 500 pedidos y evita que las alertas o recomendaciones delaten la sorpresa.",
+  "quickAnswer": "Para archivar un pedido en Amazon EE. UU., accede a **Your Orders** desde un navegador web (en computadora o vista de escritorio móvil) y pulsa **Archive order** debajo del producto. La compra pasa a la carpeta oculta **Archived Orders** —con un tope de **500 pedidos**— sin cancelar el transporte ni afectar la garantía navideña.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial holiday photography, Detailed close-up focusing on hands unwrapping a thoughtfully chosen Christmas present: Christmas delivery packages with prime ribbon, gift receipt card and holiday pine branches, on a minimalist home office desk next to a notebook, gold ribbon and pine cones, clean Scandinavian daylight-balanced interior photography with authentic textures. Photorealistic textures, authentic materials, no text, no letters, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'Paso a Paso: Cómo Archivar un Pedido en Amazon para Ocultar una Sorpresa Navideña' (como archivar un pedido en amazon para ocultar un regalo sorpresa) for guia-navidad.com, featuring equipment in deep navy blue with satin metallic trim, on a warm walnut table beside a sunlit window, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Paso a Paso: Cómo Archivar un Pedido en Amazon para Ocultar una Sorpresa Navideña"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Paso a Paso: Cómo Archivar un Pedido en Amazon para Ocultar una Sorpresa Navideña** te permite ahorrar tiempo, respetar tu presupuesto en dólares y acertar con cada persona de tu lista navideña. En **Guia-Navidad.com** hemos preparado este manual práctico paso a paso pensado para quienes compran sus regalos de Navidad en **Amazon Estados Unidos**, combinando edad, intereses y tope de gasto sin estrés."
+      "text": "Si compartes la computadora de casa o prestas tu teléfono para buscar recetas de Nochebuena, dejar un regalo recién comprado en la vista principal de **Your Orders** equivale a regalar el spoiler antes de tiempo. Usar la función de archivo te permite limpiar esa pantalla en segundos mientras coordinas tus compras con las [fechas límite de envío para recibir regalos antes del 24 de diciembre](/compras-y-envios-amazon-navidad/fechas-limite-de-envio-amazon-prime-para-que-llegue-antes-del-24-de-diciembre/)."
     },
     {
       "type": "h2",
-      "text": "Claves prácticas sobre Paso a Paso: Cómo Archivar un Pedido en Amazon para Ocultar una Sorpresa Navideña"
+      "text": "Por qué la app móvil de Amazon oculta el botón Archive Order"
     },
     {
       "type": "p",
-      "text": "Cuando aplicas una metodología clara en **paso a paso: cómo archivar un pedido en amazon para ocultar una sorpresa navideña**, dejas de comprar por impulso a última hora y pasas a elegir regalos que realmente conectan con quien los recibe. Recuerda siempre que un detalle bien pensado de **[menos de US$25](/regalos-por-presupuesto/regalos-de-navidad-por-menos-de-25-dolares-amazon/)** que se usa todos los días supera a cualquier objeto costoso elegido al azar."
+      "text": "Un obstáculo frecuente al buscar cómo archivar un pedido es que **la aplicación oficial de Amazon para iOS y Android no muestra la opción de archivo** en la ficha de órdenes. Para hacerlo desde el celular sin encender una laptop, abre Chrome o Safari, entra a `amazon.com` y activa el modo **Sitio de escritorio** en el menú del navegador. Allí podrás ocultar desde una cámara **Fujifilm Instax Mini 12** hasta juegos familiares comprados bajo las [promociones Compra 3 y Ahorra en detalles pequeños](/compras-y-envios-amazon-navidad/como-aprovechar-los-descuentos-por-compra-multiple-en-stocking-stuffers/), o incluso revisar cómo [personalizar una eGift Card con foto familiar](/compras-y-envios-amazon-navidad/como-comprar-tarjetas-de-regalo-personalizadas-con-foto-familiar-en-amazon/) si prefieres un obsequio digital."
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Regla de Oro para Acertar por Edad, Intereses y Presupuesto",
-      "text": "Antes de añadir cualquier regalo al carrito en Amazon EE. UU., pregúntate: 1) ¿Corresponde a su etapa de edad actual?; 2) ¿Lo usará al menos una vez por semana según sus intereses (juguetes, tecnología o confort en el hogar)?; 3) ¿Está dentro de mi presupuesto acordado con Gift Receipt incluido?"
+      "text": "Archivar no borra la orden ni cancela garantías. Para revisar el rastreo o gestionar un cambio tras Nochebuena, ve a **Account & Lists > Your Account**, baja hasta **Ordering and shopping preferences** y abre **Archived orders** para consultar o desarchivar el pedido cuando quieras.",
+      "title": "Dónde encontrar tus regalos después de archivarlos"
     },
     {
       "type": "h2",
-      "text": "Tabla de referencia rápida según presupuesto y perfil de destinatario"
+      "text": "Pasos exactos para mover una compra a la carpeta Archived Orders"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Inicia sesión en `amazon.com` desde una computadora (o activa la vista de escritorio en tu navegador móvil) y haz clic en **Returns & Orders** en la barra superior.",
+        "Localiza el pedido navideño que deseas ocultar y pulsa el enlace **Archive order** ubicado en la esquina inferior izquierda del recuadro del producto.",
+        "Confirma la operación en la ventana emergente; Amazon permite acumular hasta **500 pedidos archivados** por cuenta sin costo ni restricción temporal.",
+        "Recarga la página principal de **Your Orders** para confirmar que la tarjeta desapareció del historial visible mientras el código de seguimiento sigue activo."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué sigue visible tras archivar un pedido navideño"
     },
     {
       "type": "table",
-      "caption": "Guía rápida aplicada a Paso a Paso: Cómo Archivar un Pedido en Amazon para Ocultar una Sorpresa Navideña",
       "headers": [
-        "Rango de Presupuesto",
-        "¿Para quién es una buena opción?",
-        "Ejemplos Recomendados en Amazon EE. UU."
+        "Sección de la cuenta",
+        "¿Desaparece al archivar?",
+        "Medida complementaria recomendada"
       ],
       "rows": [
         [
-          "**Menos de US$15 (Stocking Stuffers)**",
-          "Calcetines navideños, profesores, vecinos y detalles complementarios",
-          "[Set Burt's Bees Classics](/resenas-de-regalos-amazon/burts-bees-holiday-gift-set-5-piezas/) y [Juego Taco Cat Goat Cheese Pizza](/resenas-de-regalos-amazon/taco-cat-goat-cheese-pizza-juego-cartas/)"
+          "Listado Your Orders",
+          "Sí, se traslada a Archived Orders",
+          "Archiva apenas confirmes el pago del regalo"
         ],
         [
-          "**Menos de US$25 (Amigo Secreto)**",
-          "Compañeros de oficina, Secret Santa, White Elephant y amigos",
-          "[Anker Power Bank 10.000 mAh](/resenas-de-regalos-amazon/anker-power-bank-10000mah-usb-c/) y [Calentador de Taza](/resenas-de-regalos-amazon/calentador-de-taza-inteligente-escritorio/)"
+          "Notificaciones push y correos",
+          "No, siguen emitiéndose avisos de envío",
+          "Silencia alertas en Settings > Notifications"
         ],
         [
-          "**US$25 a US$50 (Regalo Versátil)**",
-          "Hermanos, padres, niños (3–11 años) y jóvenes",
-          "[Amazon Echo Dot 5.ª Gen](/resenas-de-regalos-amazon/amazon-echo-dot-5ta-generacion-regalo-navidad/), [Stanley Quencher](/resenas-de-regalos-amazon/stanley-quencher-h20-flowstate-40-oz/) y [LEGO Classic](/resenas-de-regalos-amazon/lego-classic-caja-ladrillos-creativos-grande/)"
+          "Historial de navegación y Buy Again",
+          "No se limpia de forma automática",
+          "Borra el artículo en Browsing History"
         ],
         [
-          "**US$50 a US$150 (Regalo Principal)**",
-          "Hijos, pareja, padres y abuelos",
-          "[Kindle Paperwhite](/resenas-de-regalos-amazon/amazon-kindle-paperwhite-16gb-lector/), [Instax Mini 12](/resenas-de-regalos-amazon/fujifilm-instax-mini-12-camara-instantanea/), [MAGNA-TILES](/resenas-de-regalos-amazon/magna-tiles-classic-100-piezas-magneticas/) y [Cafetera Keurig](/resenas-de-regalos-amazon/keurig-k-express-cafetera-compacta/)"
+          "Rastreo y política de retorno",
+          "Permanece operativo al 100 %",
+          "Gestiona etiquetas desde Archived Orders"
         ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Paso a paso para aplicarlo en tus compras de esta Navidad"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Haz tu lista por nombre, edad y tope en dólares",
-          "text": "Anota a cada persona junto a su edad o interés principal (juguetes, tecnología, cocina, lectura o relax) y asigna un presupuesto fijo antes de abrir la tienda."
-        },
-        {
-          "name": "Verifica para quién es ideal cada producto recomendado",
-          "text": "Apóyate en nuestras fichas comparativas donde explicamos exactamente qué perfil aprovecha mejor cada regalo."
-        },
-        {
-          "name": "Compra con envío Prime y activa el recibo de regalo",
-          "text": "En Amazon Estados Unidos marca 'This is a gift' para incluir el Gift Receipt sin precio y disfrutar de cambios gratuitos hasta el 31 de enero."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar en diciembre"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar de revisar si el regalo requiere pilas o accesorios:** cuando regales juguetes o gadgets, verifica si utiliza batería recargable USB-C o pilas AA/AAA para que pueda estrenarse en la misma Nochebuena.",
-        "**No usar el filtro de edad real en regalos infantiles:** elegir un juguete demasiado complejo frustra al niño; guiarte por nuestra **[tabla de juguetes por edad](/juguetes-y-regalos-por-edad/mejores-juguetes-de-navidad-por-edad-amazon-estados-unidos/)** garantiza horas de juego seguro.",
-        "**Olvidar el recibo de regalo (Gift Receipt):** incluirlo no tiene ningún costo en Amazon y da tranquilidad total al destinatario."
-      ]
+      ],
+      "caption": "Comportamiento de las funciones de Amazon después de pulsar Archive order"
     },
     {
       "type": "cta",
-      "text": "¿Necesitas ideas concretas de regalos según la edad, intereses y presupuesto de tu familia? Pregúntale ahora a nuestro Asesor de Regalos IA."
+      "text": "Antes de cerrar sesión, comprueba que tu carrito no guarde versiones recientes ni recomendaciones obvias en pantalla. Si deseas explorar más trucos de logística y privacidad para diciembre, visita el [hub principal de compras y envíos navideños](/compras-y-envios-amazon-navidad/) o consulta al **Asesor IA** y revisa la disponibilidad actual de tus regalos favoritos en las tarjetas de Amazon integradas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo me ayuda Paso a Paso: Cómo Archivar un Pedido en Amazon para Ocultar una Sorpresa Navideña a elegir mejores regalos en Amazon?",
-      "a": "Te proporciona un método ordenado para filtrar por edad, intereses personales y presupuesto en dólares, evitando compras impulsivas y asegurando que cada destinatario reciba algo útil y bien valorado."
+      "q": "¿Archivar un pedido en Amazon cancela el envío o anula el derecho a devolución?",
+      "a": "No. Archivar un pedido únicamente lo retira de la vista predeterminada de Your Orders y lo guarda en Archived Orders. El transporte, los correos de seguimiento, el recibo de regalo y el plazo de devolución hasta enero continúan exactamente iguales."
     },
     {
-      "q": "¿Cuál es el presupuesto más recomendable para un intercambio de Amigo Secreto?",
-      "a": "En Estados Unidos y Latinoamérica el tope más equilibrado es de US$20 a US$25 (o US$15 para detalles de oficina y calcetines navideños), rango en el que existen decenas de productos de primeras marcas con envío Prime."
+      "q": "¿Cuántos pedidos se pueden archivar como máximo en Amazon EE. UU.?",
+      "a": "Amazon permite mantener hasta 500 pedidos dentro de la carpeta Archived Orders por cuenta. Si llegas a ese tope histórico, basta con desarchivar compras antiguas de años anteriores para liberar espacio para tus regalos navideños actuales."
     },
     {
-      "q": "¿Hasta cuándo se pueden cambiar los regalos comprados en Amazon en Navidad?",
-      "a": "La mayoría de los productos elegibles comprados en Amazon Estados Unidos entre el 1 de noviembre y el 31 de diciembre pueden devolverse o cambiarse hasta el 31 de enero del año siguiente."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Holiday Help & Gift Receipt Guide",
-      "url": "https://www.amazon.com/gp/help/customer/display.html"
+      "q": "¿Cómo recupero o veo un pedido archivado si necesito rastrear la entrega?",
+      "a": "Debes entrar desde un navegador web a amazon.com, abrir Account & Lists > Your Account, desplazarte hasta el bloque Ordering and shopping preferences y hacer clic en Archived orders. Desde allí puedes ver la orden o pulsar Unarchive order para devolverla al listado principal."
     }
   ],
   "related": [
+    "/compras-y-envios-amazon-navidad/como-comprar-tarjetas-de-regalo-personalizadas-con-foto-familiar-en-amazon/",
+    "/compras-y-envios-amazon-navidad/como-aprovechar-los-descuentos-por-compra-multiple-en-stocking-stuffers/",
     "/compras-y-envios-amazon-navidad/",
-    "/compras-y-envios-amazon-navidad/como-comprar-regalos-de-navidad-en-amazon-estados-unidos-guia/",
-    "/compras-y-envios-amazon-navidad/como-usar-gift-receipt-recibo-de-regalo-amazon-sin-precio/",
     "/compras-y-envios-amazon-navidad/fechas-limite-de-envio-amazon-prime-para-que-llegue-antes-del-24-de-diciembre/"
   ],
-  "datePublished": "2026-11-23",
-  "dateModified": "2026-11-23",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-archivar-un-pedido-en-amazon-para-ocultar-un-regalo-sorpresa.webp"
 }
